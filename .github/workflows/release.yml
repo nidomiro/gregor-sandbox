@@ -106,4 +106,5 @@ jobs:
           VERSION: ${{ needs.release.outputs.version }}
           TAG: ${{ needs.release.outputs.tag }}
           PRERELEASE: ${{ needs.release.outputs.prerelease }}
-        run: echo "would publish $VERSION ($TAG, pre-release: $PRERELEASE)" | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          echo "would publish $VERSION ($TAG, pre-release: $PRERELEASE)" | tee -a "$GITHUB_STEP_SUMMARY"
