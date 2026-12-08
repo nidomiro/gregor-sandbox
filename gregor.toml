@@ -16,3 +16,7 @@ path     = "README.md"
 kind     = "markers"
 channels = ["stable"]
 format   = "{version}"
+
+[[release.branches]]
+pattern  = "hotfix/*"
+max-bump = "patch"
