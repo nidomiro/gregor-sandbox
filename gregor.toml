@@ -1,0 +1,18 @@
+[release]
+tag-template         = "v{version}"
+initial-version      = "1.0.0"
+pre-release-channels = ["alpha", "beta", "rc"]
+
+[[release.branches]]
+pattern = "main"
+
+[[files]]
+path = "gradle.properties"
+kind = "properties"
+key  = "version"
+
+[[files]]
+path     = "README.md"
+kind     = "markers"
+channels = ["stable"]
+format   = "{version}"
